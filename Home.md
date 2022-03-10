@@ -13,6 +13,8 @@
   4. [Signatures of the finite-temperature mirror symmetry breaking in the $S=1/2$ Shastry-Sutherland model](https://arxiv.org/abs/2012.15546)
      - use canonical thermal pure quantum (TPQ)
 
+  5. [Dynamics and Instabilities of the Shastry-Sutherland Model](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.247201)
+    - apply magnetic field
 <br>
 
 - ### Majumder-gohsh
@@ -37,6 +39,9 @@
   4. [Majorana-magnon crossover by a magnetic field in the Kitaev model:Continuous-time quantum Monte Carlo study](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.101.100408)
       - simulate with QMC.
 
+
+- ### pyrochlore lattice
+  1. [Monte Carlo study of the discontinuous quantum phase transition in the transverse-field Ising model on the pyrochlore lattice](https://arxiv.org/abs/1808.09827)
 - ### Negative sign problem
 
   1. [Symmetry-protected topological order and negative-sign problem for SO(N) bilinear-biquadratic chains](https://arxiv.org/abs/1312.2643)
