@@ -12,6 +12,7 @@
 
   4. [Signatures of the finite-temperature mirror symmetry breaking in the $S=1/2$ Shastry-Sutherland model](https://arxiv.org/abs/2012.15546)
      - use canonical thermal pure quantum (TPQ)
+     - also, The ground state phase diagram is listed.
 
   5. [Dynamics and Instabilities of the Shastry-Sutherland Model](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.247201)
     - apply magnetic field
