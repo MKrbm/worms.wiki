@@ -12,7 +12,8 @@
 
   4. [Signatures of the finite-temperature mirror symmetry breaking in the $S=1/2$ Shastry-Sutherland model](https://arxiv.org/abs/2012.15546)
      - use canonical thermal pure quantum (TPQ)
-
+  5. [Thermodynamic properties of the Shastry-Sutherland model from quantum Monte Carlo simulations](https://arxiv.org/abs/1808.02043)
+     - Check "negative sign problem" part.
 <br>
 
 - ### Majumder-gohsh
@@ -57,3 +58,11 @@
 - ### frustration-free model
   1. [Multiple magnetization plateaus induced by farther neighbor interaction in an $S = 1$ two-leg Heisenberg spin ladder](https://arxiv.org/abs/2102.07473)
      - Consider the interaction that couples up to the nextnearest neighbor rungs and find an exactly solvable regime where the ground states become **product states**. 
+
+
+- ### reweighting 
+  1. [Nakamura, Tota, Naomichi Hatano, and Hidetoshi Nishimori. 1992. “Reweighting Method for Quantum Monte Carlo Simulations with the Negative-Sign Problem.” Journal of the Physical Society of Japan 61 (10): 3494–3502.](https://journals.jps.jp/doi/10.1143/JPSJ.61.3494)
+      -  Studying J1J2 model with quantum monte carlo algorithm. Note that trotter number is finite here, which means there is systematical bias for calculation.
+  2. [Hatano, Naomichi. 1994. “Data Analysis for Quantum Monte Carlo Simulations with the Negative-Sign Problem.” Journal of the Physical Society of Japan 63 (5): 1691–97.](https://journals.jps.jp/doi/10.1143/JPSJ.63.1691)
+      - Data analysis for reweighting method. Particulally this paper refer to the distribution of ratio of expectation value.
+  
