@@ -12,7 +12,12 @@
 
   4. [Signatures of the finite-temperature mirror symmetry breaking in the $S=1/2$ Shastry-Sutherland model](https://arxiv.org/abs/2012.15546)
      - use canonical thermal pure quantum (TPQ)
-  5. [Thermodynamic properties of the Shastry-Sutherland model from quantum Monte Carlo simulations](https://arxiv.org/abs/1808.02043)
+     - also, The ground state phase diagram is listed.
+
+  5. [Dynamics and Instabilities of the Shastry-Sutherland Model](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.247201)
+    - apply magnetic field
+
+  6. [Thermodynamic properties of the Shastry-Sutherland model from quantum Monte Carlo simulations](https://arxiv.org/abs/1808.02043)
      - Check "negative sign problem" part.
 <br>
 
@@ -26,6 +31,21 @@
      - can remove negative sign at fully frustrated parameter point ($J_\times = J_\parallel$) by local unitary transformation. 
 
 
+- ### Kitaev model
+  1. [An introduction to Kitaev model-I](https://arxiv.org/abs/2006.11549)
+
+  2. [Anyons in an exactly solved model and beyond](https://arxiv.org/abs/cond-mat/0506438)
+    - original paper of kitaev.
+
+  3. [Theory of the Kitaev model in a [111] magnetic field](https://www.nature.com/articles/s41467-022-28014-3)
+      - summerizing several methods for simulating Kitaev model (DMRG, tensor-network)
+
+  4. [Majorana-magnon crossover by a magnetic field in the Kitaev model:Continuous-time quantum Monte Carlo study](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.101.100408)
+      - simulate with QMC.
+
+
+- ### pyrochlore lattice
+  1. [Monte Carlo study of the discontinuous quantum phase transition in the transverse-field Ising model on the pyrochlore lattice](https://arxiv.org/abs/1808.09827)
 - ### Negative sign problem
 
   1. [Symmetry-protected topological order and negative-sign problem for SO(N) bilinear-biquadratic chains](https://arxiv.org/abs/1312.2643)
