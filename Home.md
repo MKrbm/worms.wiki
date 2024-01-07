@@ -23,6 +23,7 @@
 
 - ### Majumder-gohsh
   1. [Exact ground states of frustrated quantum spin systems consisting of spin-dimer units](https://arxiv.org/abs/1612.07515)
+  2. [Nakamura, Tota, Satoshi Takada, Kiyomi Okamoto, and Naoki Kurosawa. 1997. “Haldane and Dimer Gap in General Double Spin-Chain Models.” arXiv [cond-Mat]. arXiv. http://arxiv.org/abs/cond-mat/9702182.](https://arxiv.org/abs/cond-mat/9702182)
 
 - ### ladder model
   1. [Multiple magnetization plateaus induced by farther neighbor interaction in an S=1 two-leg Heisenberg spin ladder](https://arxiv.org/abs/2102.07473)
